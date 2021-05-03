@@ -3,36 +3,28 @@
   - [개발 규칙](https://github.com/cacao-friends-shop/cacao-friends-shop_client/wiki/)
   - [Git 규칙](https://github.com/connect-foundation/2019-11/wiki/ruleGit)
   - [스크럼](https://github.com/connect-foundation/2019-11/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-    - [HackMD](https://hackmd.io/HRqXVEW7TMyL6haMHQAkoQ?both)
-- 개발 프로세스
   - [PR규칙](https://github.com/connect-foundation/2019-11/wiki/%EA%B8%B0%EB%8A%A5%EA%B0%9C%EB%B0%9C-%EC%88%9C%EC%84%9C)
   - [프론트개발규칙](https://github.com/connect-foundation/2019-11/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EA%B0%9C%EB%B0%9C%EA%B7%9C%EC%B9%99)
 - 기획
-  - [아이디어](https://github.com/connect-foundation/2019-11/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%ED%9A%8C%EC%9D%98)
   - [기능 리스트](https://github.com/connect-foundation/2019-11/wiki/%EA%B8%B0%EB%8A%A5%EB%AA%A9%EB%A1%9D)
-  - [화면 기획서](https://github.com/connect-foundation/2019-11/wiki/UI-%EB%94%94%EC%9E%90%EC%9D%B8---%ED%99%94%EB%A9%B4-%EA%B8%B0%ED%9A%8D)
   - [데이터베이스](https://github.com/connect-foundation/2019-11/wiki/Database)
   - [API](https://github.com/connect-foundation/2019-11/wiki/API)
-- 스프린트 기획
+- 스프린트 목표
+
+  - [Week1](https://github.com/connect-foundation/2019-11/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%EA%B3%84%ED%9A%8D%ED%9A%8C%EC%9D%98)
   - [Week2](https://github.com/connect-foundation/2019-11/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8%EA%B3%84%ED%9A%8D%ED%9A%8C%EC%9D%98)
   - [Week3](https://github.com/connect-foundation/2019-11/wiki/week3sprinter)
-  - [Week4](https://github.com/connect-foundation/2019-11/wiki/week4sprinter)
-  - [Week5](https://github.com/connect-foundation/2019-11/wiki/week5sprinter)
-  - [Week6](https://github.com/connect-foundation/2019-11/wiki/week6sprinter)
-  - [Week7](https://github.com/connect-foundation/2019-11/wiki/week7sprinter)
+
 - 팀 회고
-  - [HackMD](https://hackmd.io/Mn6wtbT6SmSucvMZ3BMrIw)
+
   - [Week2](https://github.com/connect-foundation/2019-11/wiki/회고2주차)
   - [Week3](https://github.com/connect-foundation/2019-11/wiki/회고3주차)
-  - [Week4](https://github.com/connect-foundation/2019-11/wiki/회고4주차)
-  - [Week5](https://github.com/connect-foundation/2019-11/wiki/회고5주차)
-  - [Week6](https://github.com/connect-foundation/2019-11/wiki/회고6주차)
+
 - 기술 공유
+
   - Week 2
+
     - [storybook](https://github.com/connect-foundation/2019-11/wiki/storybook)
+
   - Week 3
-    - [우리서버의typeorm](https://github.com/connect-foundation/2019-11/wiki/typeorm_server)
-  - Week 4
     - [Infinite Scroll](https://github.com/connect-foundation/2019-11/wiki/Week-4-Infinite-Scroll)
-  - Week 5
-    - [firebase](https://github.com/connect-foundation/2019-11/wiki/Week-5-firebase)
