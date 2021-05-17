@@ -4,10 +4,7 @@
 
    ```HTTP
    HTTP method : get
-   URL : "/member/duplicated/{nickname}"
-
-   exam
-   "/members/duplicated/kimmoonsub"
+   URL : "/members/duplicated/{email}/checked-nickname"
 
    중복 검사 통과(사용 가능 닉네임) : false
    중복 검사 실패(이미 사용중) : true
@@ -17,10 +14,7 @@
 
    ```HTTP
    HTTP method : get
-   URL : "/member/duplicated/{email}"
-
-   exam
-   "/members/duplicated/rlgur405@gmail.com"
+   URL : "/members/duplicated/{email}/checked-email"
 
    중복 검사 통과(사용 가능 닉네임) : false
    중복 검사 실패(이미 사용중) : true
