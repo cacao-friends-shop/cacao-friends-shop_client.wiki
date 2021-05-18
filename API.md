@@ -440,9 +440,9 @@ request body example :
   - `/comments/{postId}/posts`
     - uri에 post id를 보내면 해당 post에 해당하는 comment를 전체 조회함.
     - ex) `/comments/1/posts` post id가 1인 포스트 comment 전체 조회
-- `/comments/{memberId}/members`
-  - 위와 똑같이 member id를 보내면 해당 member의 comment를 전체 조회함
-  - ex) `/comments/1/members` member id가 1인 member의 comment 전체조회
+  - `/comments/{memberId}/members`
+    - 위와 똑같이 member id를 보내면 해당 member의 comment를 전체 조회함
+    - ex) `/comments/1/members` member id가 1인 member의 comment 전체조회
 - POST
   - comment 생성
   - 위 이미지 변수이름 맞춰서 body에 보내야함
