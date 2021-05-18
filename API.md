@@ -398,20 +398,33 @@ request body example :
 
 ### POST API
 
-![이미지1](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fb18ad367-ab24-4c6b-bbfd-7c9a83373ca8%2FUntitled.png?table=block&id=a6c19e9c-0f3b-4ad7-bd0e-930f0a89a2bc&width=3840&userId=df25b076-7959-443b-a122-57a0541e55fc&cache=v2)
-
 `/posts`
 
 - GET
+
+  - ![이미지1](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fbee0db29-63f4-42e3-881f-efdbe8092752%2FUntitled.png?table=block&id=4a1579a6-f9cb-4b6f-9b2f-12041c55b58f&spaceId=de6524cf-8b18-42bb-bafd-9a0decf9e63e&width=860&userId=df25b076-7959-443b-a122-57a0541e55fc&cache=v2)
   - post 전체 조회
+  - `/posts/{id}`
+    - ex) `/posts/1`
+    - post id별로 조회
+  - `/posts/{characterType}`
+    - ex) `/posts/라이언`
+    - post 캐릭터 타입별 조회
+
 - POST
+
+  - ![이미지2](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fb18ad367-ab24-4c6b-bbfd-7c9a83373ca8%2FUntitled.png?table=block&id=a6c19e9c-0f3b-4ad7-bd0e-930f0a89a2bc&width=3840&userId=df25b076-7959-443b-a122-57a0541e55fc&cache=v2)
   - post 생성
   - 위 이미지에있는대로 body에 변수이름을 맞춰야함. List는 배열, Long은 number임
   - id는 비어있어야함
+
 - PUT
+
   - post 업데이트
   - 생성할 때 처럼 body에 변수이름 맞춰서 보내면 됨
   - id가 있어야함.
+  - id만 필수, 나머지는 수정된 부분만 보내면됨(전체 보내도됨)
+
 - DELETE
   - id를 uri에 같이 보내야함
   - ex) `/posts/1`
@@ -424,8 +437,12 @@ request body example :
 `/comments`
 
 - GET
-  - uri에 post id를 보내면 해당 post에 해당하는 comment를 전체 조회함.
-  - ex) `/comments/1` id가 1인 포스트 comment 전체 조회
+  - `/comments/{postId}/posts`
+    - uri에 post id를 보내면 해당 post에 해당하는 comment를 전체 조회함.
+    - ex) `/comments/1/posts` post id가 1인 포스트 comment 전체 조회
+- `/comments/{memberId}/members`
+  - 위와 똑같이 member id를 보내면 해당 member의 comment를 전체 조회함
+  - ex) `/comments/1/members` member id가 1인 member의 comment 전체조회
 - POST
   - comment 생성
   - 위 이미지 변수이름 맞춰서 body에 보내야함
