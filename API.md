@@ -373,6 +373,29 @@ request body example :
 1번 상품 13개, 2번 상품 22개 주문하기입니다.
 ```
 
+10. 상품 리뷰
+
+![이미지3](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fcf61bf84-92c8-4e91-b75c-36f0734df0b2%2FUntitled.png?table=block&id=77b4a4d1-0a0e-418f-9aa8-248bec29596b&width=3840&userId=df25b076-7959-443b-a122-57a0541e55fc&cache=v2)
+
+`/reviews`
+
+- GET
+  - uri에 product id를 보내면 해당 product에 해당하는 review를 전체 조회함.
+  - ex) `/reviews/1` id가 1인 product의 reivew 전체 조회
+- POST
+  - review 생성
+  - 위 이미지 변수이름 맞춰서 body에 보내야함
+  - id가 비어있어야함
+- PUT
+  - review업데이트
+  - 위 이미지 변수이름 맞춰서 body에 보내야함
+  - id가 있어야함
+  - 좋아요 개수 변경, rating 변경도 해당 review id값과 likeCount, rating 수정해서 보내면 됨.
+- DELETE
+  - id를 uri에 같이 보내야함
+  - ex) `/reviews/1`
+  - 해당 id값 review가 삭제됨
+
 ### POST API
 
 ![이미지1](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fb18ad367-ab24-4c6b-bbfd-7c9a83373ca8%2FUntitled.png?table=block&id=a6c19e9c-0f3b-4ad7-bd0e-930f0a89a2bc&width=3840&userId=df25b076-7959-443b-a122-57a0541e55fc&cache=v2)
@@ -416,26 +439,3 @@ request body example :
   - id를 uri에 같이 보내야함
   - ex) `/comments/1`
   - 해당 id값 comment가 삭제됨
-
-## Review
-
-![이미지3](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fcf61bf84-92c8-4e91-b75c-36f0734df0b2%2FUntitled.png?table=block&id=77b4a4d1-0a0e-418f-9aa8-248bec29596b&width=3840&userId=df25b076-7959-443b-a122-57a0541e55fc&cache=v2)
-
-`/reviews`
-
-- GET
-  - uri에 product id를 보내면 해당 product에 해당하는 review를 전체 조회함.
-  - ex) `/reviews/1` id가 1인 product의 reivew 전체 조회
-- POST
-  - review 생성
-  - 위 이미지 변수이름 맞춰서 body에 보내야함
-  - id가 비어있어야함
-- PUT
-  - review업데이트
-  - 위 이미지 변수이름 맞춰서 body에 보내야함
-  - id가 있어야함
-  - 좋아요 개수 변경, rating 변경도 해당 review id값과 likeCount, rating 수정해서 보내면 됨.
-- DELETE
-  - id를 uri에 같이 보내야함
-  - ex) `/reviews/1`
-  - 해당 id값 review가 삭제됨
